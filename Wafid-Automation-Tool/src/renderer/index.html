@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Wafid Automation Tool</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Wafid Target Medical Center Automation</h1>
+        <div class="controls">
+            <button id="upload-btn">Upload Passport CSV</button>
+            <span id="file-name">No file selected</span>
+            <button id="start-stop-btn">Start Automation</button>
+            <button id="settings-btn" onclick="window.location.href='settings.html'">Settings</button>
+        </div>
+        
+        <h2>Real-Time Logs</h2>
+        <div class="logs-container">
+            <table id="logs-table">
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>Passport #</th>
+                        <th>Assigned Center</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+        <div id="status-bar"></div>
+    </div>
+    <script src="assets/renderer.js"></script>
+</body>
+</html>
